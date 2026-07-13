@@ -23,7 +23,7 @@
 ## 실행과 구현 자료
 
 - [아맞다! 프로젝트](https://github.com/users/ppre1ude/projects/3): 작업 상태, 제품 단계와 실행 순서
-- [GitHub Issues](https://github.com/ppre1ude/hub/issues): 구현 범위, 검증과 제품 결정
+- [GitHub 이슈](https://github.com/ppre1ude/hub/issues): 구현 범위, 검증과 제품 결정
 - [검색 구현 계약](https://github.com/ppre1ude/hub/blob/main/docs/retrieve.md): 점수, 정렬, 결과 제한과 테스트 기준
 - [에이전트 작업 컨텍스트](https://github.com/ppre1ude/hub/blob/main/CONTEXT.md): 작업 전에 확인할 핵심 제약과 기술 문서 안내
 

@@ -13,7 +13,7 @@
 **실행**
 
 - [아맞다! 프로젝트](https://github.com/users/ppre1ude/projects/3)
-- [GitHub Issues](https://github.com/ppre1ude/hub/issues)
+- [GitHub 이슈](https://github.com/ppre1ude/hub/issues)
 
 **저장소 기준**
 

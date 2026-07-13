@@ -43,4 +43,4 @@
 - 최소 5명이 배포된 제품에서 핵심 흐름을 사용합니다.
 - 가장 큰 실패 원인 하나를 개선하고 다시 배포합니다.
 
-구현 상태와 실행 순서는 [아맞다! 프로젝트](https://github.com/users/ppre1ude/projects/3), 기능별 완료 기준은 [GitHub Issues](https://github.com/ppre1ude/hub/issues)에서 확인합니다. 검색 알고리즘과 테스트 수치는 [docs/retrieve.md](https://github.com/ppre1ude/hub/blob/main/docs/retrieve.md)에서 관리합니다.
+구현 상태와 실행 순서는 [아맞다! 프로젝트](https://github.com/users/ppre1ude/projects/3), 기능별 완료 기준은 [GitHub 이슈](https://github.com/ppre1ude/hub/issues)에서 확인합니다. 검색 알고리즘과 테스트 수치는 [docs/retrieve.md](https://github.com/ppre1ude/hub/blob/main/docs/retrieve.md)에서 관리합니다.
