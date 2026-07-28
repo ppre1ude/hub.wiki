@@ -14,6 +14,7 @@
 
 - [제품 개요](제품-개요): 해결하려는 문제, 사용자, 제품이 약속하는 가치
 - [도메인 언어](도메인-언어): 인사이트, 보관함, 검색, 꺼내보기 등 공통 용어
+- [UX 라이팅](UX-라이팅): 제품 목소리, 핵심 용어와 상태별 작성 원칙
 - [현재 MVP](현재-MVP): 현재 검증할 가설과 제품 범위
 - [인사이트 저장](인사이트-저장): 저장 흐름과 개인 맥락을 남기는 방식
 - [검색과 꺼내보기](검색과-꺼내보기): 두 경험의 역할과 공통 검색 원칙
@@ -25,6 +26,7 @@
 - [아맞다! 프로젝트](https://github.com/users/ppre1ude/projects/3): 작업 상태, 제품 단계와 실행 순서
 - [GitHub 이슈](https://github.com/ppre1ude/hub/issues): 구현 범위, 검증과 제품 결정
 - [검색 구현 계약](https://github.com/ppre1ude/hub/blob/main/docs/retrieve.md): 점수, 정렬, 결과 제한과 테스트 기준
+- [UX 라이팅 정본](https://github.com/ppre1ude/hub/blob/main/docs/ux-writing.md): 코드와 함께 검증하는 제품 문구 계약
 - [에이전트 작업 컨텍스트](https://github.com/ppre1ude/hub/blob/main/CONTEXT.md): 작업 전에 확인할 핵심 제약과 기술 문서 안내
 
 코드와 함께 바뀌는 수치와 알고리즘은 저장소 문서에서 관리합니다.
